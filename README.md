@@ -1,7 +1,9 @@
-## ✨ Full Stack Realtime Chat Application ✨
+# ✨ Full Stack Realtime Chat Application ✨
 Live Link: https://real-time-chat-application-0.onrender.com
 
-Highlights:
+A **Full Stack Realtime Chat Application** built using **MERN (MongoDB, Express, React, Node.js)** with **Socket.io** for real-time communication, styled with **TailwindCSS** and **DaisyUI**.  
+
+## Key features include: 
 - 🌟 Tech stack: MERN + Socket.io + TailwindCSS + Daisy UI
 - 🎃 Authentication && Authorization with JWT
 - 👾 Real-time messaging with Socket.io
